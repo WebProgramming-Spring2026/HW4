@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sophie Nguyen - Memory Matching Game</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main id="main">
+      <h3 class="main__header">Memory Matching Game!</h3>
+      <p class="main__header-caption">
+        You have 120 seconds to match as many images as you can! Please select a
+        level and Click NEW GAME to begin!
+      </p>
+        <p class="main__header-caption">
+        <a href="guess.html" class="nav-link">Warm Up: Play Number Guessing Game</a>
+      </p>
+      <div class="scoreboard" id="scoreboard">
+        <div class="score-line">Score: <span id="score-value">0</span></div>
+        <div class="time-line">Time: <span id="time-value">0</span>s / <span id="time-limit-value">0</span>s</div>
+        <div class="leaderboard">
+          <h4>Leaderboard (Top 5)</h4>
+          <ol id="leaderboard-list"></ol>
+          <!-- <button id="clear-leaderboard-btn" type="button" class="lb-clear-btn" aria-label="Clear stored leaderboard scores">Clear Leaderboard</button> -->
+        </div>
+      </div>
+      <table id="main-table">
+        <tr>
+          <td>
+            <div class="main-table__panel" draggable="false">
+              <img
+                class="panel-cover"
+                src="./img/00.png"
+                alt=""
+                draggable="false"
+              />
+            </div>
+          </td>
+          <td>
+            <div class="main-table__panel" draggable="false">
+              <img
+                class="panel-cover"
+                src="./img/00.png"
+                alt=""
+                draggable="false"
+              />
+            </div>
+          </td>
+          <td>
+            <div class="main-table__panel" draggable="false">
+              <img
+                class="panel-cover"
+                src="./img/00.png"
+                alt=""
+                draggable="false"
+              />
+            </div>
+          </td>
+          <td>
+            <div class="main-table__panel" draggable="false">
+              <img
+                class="panel-cover"
+                src="./img/00.png"
+                alt=""
+                draggable="false"
+              />
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <div class="main-table__panel" draggable="false">
+              <img
+                class="panel-cover"
+                src="./img/00.png"
+                alt=""
+                draggable="false"
+              />
+            </div>
+          </td>
+          <td>
+            <div class="main-table__panel" draggable="false">
+              <img
+                class="panel-cover"
+                src="./img/00.png"
+                alt=""
+                draggable="false"
+              />
+            </div>
+          </td>
+          <td>
+            <div class="main-table__panel" draggable="false">
+              <img
+                class="panel-cover"
+                src="./img/00.png"
+                alt=""
+                draggable="false"
+              />
+            </div>
+          </td>
+          <td>
+            <div class="main-table__panel" draggable="false">
+              <img
+                class="panel-cover"
+                src="./img/00.png"
+                alt=""
+                draggable="false"
+              />
+            </div>
+          </td>
+        </tr>
+      </table>
+      <div class="btn-level">
+        <button class="levels level1">Lvl 1</button>
+        <button class="levels level2">Lvl 2</button>
+        <button class="levels level3">Lvl 3</button>
+        <button class="levels new-game">New Game</button>
+        <button class="levels reset-game">Reset</button>
+      </div>
+    </main>
+    <div class="pop-up hidden">
+      <h1 class="pop-up__header">Game Over</h1>
+      <p class="final-score">Final Score: <span id="final-score-value">0</span></p>
+      <div class="leaderboard popup-leaderboard">
+        <h4>Leaderboard</h4>
+        <ol id="popup-leaderboard-list"></ol>
+      </div>
+      <button class="pop-up__btnBegin">
+        <img class="pop-up__img" src="./img/01.png" alt="01" />
+      </button>
+      <p class="restart-hint">Click the cat image above to restart the game.</p>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>

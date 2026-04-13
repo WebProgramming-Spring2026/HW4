@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sophie Nguyen - Number Guessing Game</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body class="guessing-body">
+  <main class="game-container" aria-live="polite">
+    <h1 class="game-title">Number Guessing Game</h1>
+    <p class="game-rules">Guess a number between 1 and 100: You have <span id="max-guesses-label">10</span> guesses.</p>
+    <div class="status-row">
+      <div class="clock" id="clock" aria-label="Current time"></div>
+      <div class="remaining" id="remaining" aria-label="Remaining guesses"></div>
+    </div>
+    <form id="guess-form" class="guess-form" autocomplete="off">
+      <label for="guess-input" class="sr-only">Enter a number 1-100</label>
+      <input type="number" id="guess-input" class="guess-input" min="1" max="100" required placeholder="Enter 1-100" />
+      <button type="submit" id="guess-btn" class="guess-btn">Guess</button>
+    </form>
+    <div id="message" class="status-message" role="status">New game starting...</div>
+    <div class="history" id="history" aria-label="Guess history"></div>
+    <div class="game-footer">
+      <button id="new-game-btn" class="secondary-btn" type="button">Restart Game</button>
+      <a href="index.html" class="secondary-link">Back to Matching Game</a>
+    </div>
+  </main>
+  <script src="./guess.js"></script>
+</body>
+</html>
